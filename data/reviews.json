@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,34 +13,34 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 930758,
-      "reviews_30d": 120,
-      "avg_rating_30d": 2.5,
-      "verify_mentions_30d": 17,
-      "verify_negative_share": 76,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 931090,
+      "reviews_30d": 168,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 24,
+      "verify_negative_share": 71,
+      "verify_avg_rating_30d": 1.9,
       "themes_30d": {
-        "codes": 17,
-        "ads": 8,
-        "number_lost": 2,
-        "account_blocked": 2,
+        "codes": 24,
+        "ads": 12,
+        "number_lost": 3,
+        "account_blocked": 3,
         "call_quality": 3,
-        "pricing": 19
+        "pricing": 24
       },
       "quotes": [
         {
-          "date": "2026-11-24",
+          "date": "2026-11-25",
           "rating": 1,
-          "store": "Canada",
-          "title": "I couldn’t even enter my birthday to get started",
-          "text": "I gave my data to the app and proceeded to confirm my age. Then I ran into a bot detection error code and I couldn’t use the app at all."
+          "store": "US",
+          "title": "Email verification",
+          "text": "I want you to help me to verify my email account"
         },
         {
-          "date": "2026-11-24",
+          "date": "2026-11-27",
           "rating": 5,
           "store": "US",
-          "title": "So far so good",
-          "text": "It had been a great apl besides the constant need to lock number in it should be once also i never got to use my esim and i paid for it it was supposed to be a one time…"
+          "title": "Straight up lying app",
+          "text": "I downloaded and subscribed so I can have more access to things like receiving a verification code. I am not receiving my codes and the number don’t work in general. I…"
         }
       ]
     },
@@ -49,48 +49,56 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62018,
-      "reviews_30d": 1,
-      "avg_rating_30d": 1.0,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 62017,
+      "reviews_30d": 60,
+      "avg_rating_30d": 2.1,
+      "verify_mentions_30d": 6,
+      "verify_negative_share": 83,
+      "verify_avg_rating_30d": 1.5,
       "themes_30d": {
-        "codes": 0,
+        "codes": 6,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 2,
         "call_quality": 0,
-        "pricing": 0
+        "pricing": 4
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-11-23",
+          "rating": 1,
+          "store": "US",
+          "title": "Nov 2026 update disasters",
+          "text": "I have used Voice for close to 15 years. Would on rare occasion have an issue sending out texts to someone I had not texted in a long time. Now with the update I can’t…"
+        }
+      ]
     },
     {
       "id": "talkatone",
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 142834,
-      "reviews_30d": 24,
-      "avg_rating_30d": 2.0,
-      "verify_mentions_30d": 2,
-      "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.5,
+      "ratings_count": 142878,
+      "reviews_30d": 27,
+      "avg_rating_30d": 2.1,
+      "verify_mentions_30d": 4,
+      "verify_negative_share": 75,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 2,
-        "ads": 4,
+        "codes": 4,
+        "ads": 3,
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 9
+        "pricing": 11
       },
       "quotes": [
         {
-          "date": "2026-11-15",
+          "date": "2026-11-26",
           "rating": 1,
           "store": "US",
-          "title": "Garbage app",
-          "text": "Trash garbage app. Incompetent devs, telling me too many login attempts while trying to sign up. Absolute waste of my time. I'm sorry, I do not have the patience to deal…"
+          "title": "terrible",
+          "text": "i hate the app personally because is hard to see and has s terrible interface and acts like you can get a verification message but forces you to pay but doesnt tell you…"
         }
       ]
     },
@@ -99,19 +107,19 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 616539,
-      "reviews_30d": 47,
-      "avg_rating_30d": 2.8,
+      "ratings_count": 616773,
+      "reviews_30d": 58,
+      "avg_rating_30d": 2.7,
       "verify_mentions_30d": 9,
-      "verify_negative_share": 78,
-      "verify_avg_rating_30d": 1.4,
+      "verify_negative_share": 67,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
         "codes": 9,
-        "ads": 8,
+        "ads": 11,
         "number_lost": 0,
         "account_blocked": 0,
-        "call_quality": 0,
-        "pricing": 8
+        "call_quality": 2,
+        "pricing": 11
       },
       "quotes": [
         {
@@ -128,15 +136,15 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89408,
-      "reviews_30d": 5,
-      "avg_rating_30d": 2.6,
+      "ratings_count": 89382,
+      "reviews_30d": 7,
+      "avg_rating_30d": 2.4,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
       "themes_30d": {
         "codes": 0,
-        "ads": 1,
+        "ads": 2,
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
@@ -150,23 +158,23 @@
       "id": "smsfast",
       "name": "SMSFAST",
       "source_url": "https://smsfast.com/reviews",
-      "reviews_total": 32,
+      "reviews_total": 33,
       "rating_avg": 4.2,
       "negative_count": 6,
       "distribution": {
         "5": 20,
-        "4": 4,
+        "4": 5,
         "3": 4,
         "2": 2,
         "1": 2
       },
       "first_review": "2026-06-23",
       "reviews_30d": 5,
-      "avg_rating_30d": 4.6,
-      "verify_mentions_30d": 3,
-      "verify_negative_share_30d": 33,
-      "verify_mentions": 11,
-      "verify_negative_share": 18,
+      "avg_rating_30d": 4.4,
+      "verify_mentions_30d": 4,
+      "verify_negative_share_30d": 25,
+      "verify_mentions": 12,
+      "verify_negative_share": 17,
       "quotes": [
         {
           "date": "2026-11-16",
