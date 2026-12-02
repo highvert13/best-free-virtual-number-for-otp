@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,34 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 931354,
-      "reviews_30d": 168,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 23,
-      "verify_negative_share": 70,
-      "verify_avg_rating_30d": 2.0,
+      "ratings_count": 931548,
+      "reviews_30d": 18,
+      "avg_rating_30d": 2.4,
+      "verify_mentions_30d": 6,
+      "verify_negative_share": 100,
+      "verify_avg_rating_30d": 1.2,
       "themes_30d": {
-        "codes": 23,
-        "ads": 12,
-        "number_lost": 3,
-        "account_blocked": 3,
-        "call_quality": 3,
-        "pricing": 24
+        "codes": 6,
+        "ads": 0,
+        "number_lost": 0,
+        "account_blocked": 1,
+        "call_quality": 0,
+        "pricing": 2
       },
       "quotes": [
         {
-          "date": "2026-11-25",
+          "date": "2026-11-24",
           "rating": 1,
-          "store": "US",
-          "title": "Email verification",
-          "text": "I want you to help me to verify my email account"
-        },
-        {
-          "date": "2026-11-27",
-          "rating": 5,
-          "store": "US",
-          "title": "Straight up lying app",
-          "text": "I downloaded and subscribed so I can have more access to things like receiving a verification code. I am not receiving my codes and the number don’t work in general. I…"
+          "store": "Canada",
+          "title": "I couldn’t even enter my birthday to get started",
+          "text": "I gave my data to the app and proceeded to confirm my age. Then I ran into a bot detection error code and I couldn’t use the app at all."
         }
       ]
     },
@@ -136,17 +129,17 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89382,
-      "reviews_30d": 7,
-      "avg_rating_30d": 2.4,
+      "ratings_count": 89380,
+      "reviews_30d": 2,
+      "avg_rating_30d": 3.0,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
       "themes_30d": {
         "codes": 0,
-        "ads": 2,
+        "ads": 1,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 1,
         "call_quality": 0,
         "pricing": 0
       },
