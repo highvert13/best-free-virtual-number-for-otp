@@ -105,6 +105,14 @@
             "@type": "Answer",
             "text": "Effectively yes: it is shared with everyone who visits the site, all the time."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Is an authenticator app safer than SMS codes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. It is tied to your device instead of a phone number, so a recycled or swapped number cannot receive your codes."
+          }
         }
       ]
     }
@@ -148,7 +156,7 @@
 <main id="main">
   <header class="page-header accent-green">
     <div class="container">
-      <p class="eyebrow">Privacy & safety · Nov 24, 2026 · 2 min read</p>
+      <p class="eyebrow">Privacy & safety · Nov 24, 2026 · 3 min read</p>
       <h1>Recycled Phone Numbers: What Happens to Your Accounts When You Lose a Number</h1>
       <div class="answer-box">
         <p class="answer-label">Short answer</p>
@@ -195,6 +203,24 @@
     </ol>
   </div>
 </section>
+<section class="band band-soft" id="authenticator" aria-labelledby="authenticator-title">
+  <div class="container container-narrow">
+    <p class="eyebrow">Safer second factor</p>
+    <h2 id="authenticator-title">Authenticator Apps vs SMS Codes</h2>
+    <p>An SMS code proves you control a phone number, not that you are you. When a number is recycled, moved to a criminal's SIM in a <strong>SIM swap</strong>, or reclaimed by a free app, the codes go to someone else. The US National Institute of Standards and Technology treats SMS as a restricted authentication method for this reason.</p>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr><th scope="col">Method</th><th scope="col">Tied to</th><th scope="col">Main weakness</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">SMS code</th><td>A phone number</td><td>Whoever controls the number gets the code</td></tr>
+          <tr><th scope="row">Authenticator app</th><td>A secret stored on your device</td><td>Losing the device without a backup</td></tr>
+          <tr><th scope="row">Passkey</th><td>Your device and its screen lock</td><td>Not every service supports it yet</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>A practical approach with a virtual number: use it to sign up, then turn on an authenticator app or a passkey and remove the phone number from the account's security settings. Save the backup codes the service gives you, in case you lose the device.</p>
+  </div>
+</section>
 
 <section class="band" id="faq" aria-labelledby="faq-title">
   <div class="container container-narrow">
@@ -213,6 +239,10 @@
         <summary>Is a public receive-SMS number already recycled?</summary>
         <p>Effectively yes: it is shared with everyone who visits the site, all the time.</p>
       </details>
+      <details>
+        <summary>Is an authenticator app safer than SMS codes?</summary>
+        <p>Yes. It is tied to your device instead of a phone number, so a recycled or swapped number cannot receive your codes.</p>
+      </details>
     </div>
   </div>
 </section>
@@ -222,10 +252,10 @@
     <p class="eyebrow">Keep exploring</p>
     <h2 id="related-title">Related Articles</h2>
     <div class="grid grid-3">
-      <a class="card category-card cat-green" href="/blog/authenticator-apps-vs-sms-codes/">
-        <p class="eyebrow-sm">Privacy & safety</p>
-        <h3>Authenticator Apps vs SMS Codes</h3>
-        <p>Why security agencies call SMS the weakest second factor, and when an authenticator app or passkey is the better choice.</p>
+      <a class="card category-card cat-orange" href="/blog/why-otp-not-received-on-virtual-number/">
+        <p class="eyebrow-sm">Fixes</p>
+        <h3>Why Your Virtual Number Is Not Receiving OTP Codes, and How to Fix It</h3>
+        <p>Six reasons a verification code never reaches a virtual number, how to tell which one you have, and what to do about each.</p>
         <span class="link-arrow">Read article</span>
       </a>
       <a class="card category-card cat-orange" href="/blog/whatsapp-not-sending-verification-code/">

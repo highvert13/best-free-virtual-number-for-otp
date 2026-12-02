@@ -19,3 +19,9 @@
 
 /affiliate-disclosure/ /about/ 301
 /affiliate-disclosure /about/ 301
+
+# Blog articles merged into broader guides
+/blog/sms-short-codes-explained/ /blog/why-otp-not-received-on-virtual-number/ 301
+/blog/sms-short-codes-explained /blog/why-otp-not-received-on-virtual-number/ 301
+/blog/authenticator-apps-vs-sms-codes/ /blog/recycled-phone-numbers-and-your-accounts/ 301
+/blog/authenticator-apps-vs-sms-codes /blog/recycled-phone-numbers-and-your-accounts/ 301

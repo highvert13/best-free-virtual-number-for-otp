@@ -65,22 +65,34 @@ EXPLAINERS = [
             ("Can I tell if my number is VoIP?", "Not from the digits alone. A line type lookup shows it, and the app that gave you the number usually says whether it is an internet number."),
             ("Is it illegal to use a VoIP number for verification?", "No. Using a VoIP number for your own accounts is legal. Apps are simply free to refuse them."),
         ],
-        "related": ["sms-short-codes-explained", "whatsapp-not-sending-verification-code", "textnow-not-receiving-verification-codes"],
+        "related": ["voip-vs-non-voip-numbers", "why-otp-not-received-on-virtual-number", "whatsapp-not-sending-verification-code"],
     },
     {
-        "slug": "sms-short-codes-explained",
-        "category": "explainers",
-        "date": "2026-11-24",
-        "label": "Short codes",
-        "card": "Why some verification texts come from 5- or 6-digit senders, and why those often never reach virtual numbers.",
-        "title": "SMS Short Codes: Why Some Codes Never Reach Virtual Numbers",
-        "desc": "Many verification codes are sent from 5- or 6-digit short codes. Learn what short codes are, why they often fail on virtual and foreign numbers, and what to try instead.",
-        "h1": "SMS Short Codes: Why Some Verification Codes Never Reach Virtual Numbers",
-        "answer": "A short code is a 5- or 6-digit number that companies use to send text messages in bulk, including verification codes. Short-code messages travel over carrier routes that many virtual number apps do not receive, and they only work inside one country, so codes sent this way often never arrive on a VoIP or foreign number.",
+        "slug": "why-otp-not-received-on-virtual-number",
+        "category": "fixes",
+        "date": "2026-12-02",
+        "label": "OTP not received",
+        "card": "Six reasons a verification code never reaches a virtual number, how to tell which one you have, and what to do about each.",
+        "title": "Why Is My Virtual Number Not Receiving OTP Codes? 6 Causes and Fixes",
+        "desc": "OTP code not arriving on a virtual number? Learn the six common causes, from VoIP blocking and short codes to resend limits, how to recognise each one, and what actually fixes it.",
+        "h1": "Why Your Virtual Number Is Not Receiving OTP Codes, and How to Fix It",
+        "answer": "A code usually fails to arrive for one of six reasons: the app refused the number because it is VoIP, the code was sent from a short code your number cannot receive, the number is overused, you hit a resend limit, the number is in the wrong country, or the app reclaimed the number. Find out which one applies before you request more codes, because every extra request can make a temporary block longer.",
         "sections": [
-            ("what-it-is", "The basics", """    <p>When a bank, retailer or app texts you a code from a number like <code>32665</code> or <code>227898</code>, that sender is a <strong>short code</strong>. In the US, short codes are leased through a central registry and approved by each mobile carrier before use. Companies like them because they can send large volumes of messages quickly and reliably to normal mobile phones.</p>"""),
-            ("why-fail", "Why they fail", """    <p>Short codes were built for mobile carrier networks. Delivery depends on agreements between the sender's provider and each carrier, and many internet number providers are not part of those routes. The result: the message is accepted by the sender, then silently dropped before it reaches a VoIP number.</p>
-    <p>Short codes are also national. A US short code cannot reach a UK or Australian number, so a service that only sends codes by US short code cannot verify a foreign number at all.</p>
+            ("causes", "Diagnose", """Six Reasons a Code Never Arrives""", """    <div class="table-wrap">
+      <table class="compare-table cause-table">
+        <thead><tr><th scope="col">Cause</th><th scope="col">What you see</th><th scope="col">What to do</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">The number is VoIP</th><td>"Number not supported", or no code at all, every time, for one particular service</td><td>Ask for a voice call; if the number is refused outright, use a different number type. See <a href="/blog/what-is-a-voip-number/">what a VoIP number is</a>.</td></tr>
+          <tr><th scope="row">The code comes from a short code</th><td>Other texts arrive, but codes from one company never do</td><td>Choose a voice call, email or authenticator app if offered. See <a href="#short-codes">short codes</a> below.</td></tr>
+          <tr><th scope="row">The number is overused</th><td>The number works for nobody on that service; on public sites you see codes for other people's accounts</td><td>Switch to a private number that only you receive texts on.</td></tr>
+          <tr><th scope="row">You hit the resend limit</th><td>"Too many attempts" or "Try again later" after several requests</td><td>Stop requesting codes and wait, often a few hours and sometimes a full day.</td></tr>
+          <tr><th scope="row">Wrong country</th><td>The service only lists certain country codes, or refuses numbers from yours</td><td>Use a number from the same country as the service or your account.</td></tr>
+          <tr><th scope="row">The number was reclaimed</th><td>No texts arrive at all, from anyone</td><td>Open the app and check the number is still yours; free apps take back inactive numbers.</td></tr>
+        </tbody>
+      </table>
+    </div>"""),
+            ("short-codes", "Short codes", "Short Codes: Why Some Codes Never Reach Virtual Numbers", """    <p>When a bank, retailer or app texts you a code from a number like <code>32665</code> or <code>227898</code>, that sender is a <strong>short code</strong>. Companies use short codes to send large volumes of messages to normal mobile phones. In the US they are leased through a central registry and approved by each mobile carrier.</p>
+    <p>Short-code delivery depends on agreements between the sender's provider and each carrier, and many internet number providers are not part of those routes. The message is accepted by the sender, then silently dropped before it reaches a VoIP number. Short codes are also national: a US short code cannot reach a UK or Australian number.</p>
     <div class="table-wrap">
       <table class="compare-table">
         <thead><tr><th scope="col">Sender type</th><th scope="col">Looks like</th><th scope="col">Reaches virtual numbers?</th></tr></thead>
@@ -91,25 +103,103 @@ EXPLAINERS = [
           <tr><th scope="row">Voice call</th><td>An automated call</td><td>Usually</td></tr>
         </tbody>
       </table>
-    </div>"""),
-            ("signs", "How to recognise it", """    <ul>
-      <li>Normal texts from friends arrive on the number, but codes from one particular company never do.</li>
-      <li>The same service sends codes fine to your mobile number.</li>
-      <li>Past messages from that company in your mobile inbox came from a 5- or 6-digit sender.</li>
+    </div>
+    <p>A quick test: if the same company's codes reached your mobile phone in the past from a 5- or 6-digit sender, a short code is the likely problem.</p>"""),
+            ("checklist", "Step by step", "What to Check, in Order", """    <ol class="steps">
+      <li><h3>Confirm the number is active</h3><p>Open the number app and send yourself a text from another phone. If nothing arrives, the problem is the number, not the service.</p></li>
+      <li><h3>Check the format</h3><p>Enter the number with the right country code (+1, +44, +61) and without a leading zero after it.</p></li>
+      <li><h3>Stop and wait if you were refused</h3><p>After two or three failed requests, wait at least an hour before trying again. Repeated requests can extend a temporary block.</p></li>
+      <li><h3>Try a voice call</h3><p>Many services offer "Call me instead" after the first SMS. Calls do not depend on short-code routes.</p></li>
+      <li><h3>Look for another method</h3><p>Email codes, an authenticator app or a passkey avoid SMS altogether, if the service offers them.</p></li>
+      <li><h3>Use a different number</h3><p>If one service keeps refusing the number, use another option from our <a href="/#ranking">ranking</a> for that service only.</p></li>
+    </ol>"""),
+            ("by-platform", "By platform", "Fixes for Specific Apps and Errors", """    <ul>
+      <li><a href="/blog/whatsapp-not-sending-verification-code/">WhatsApp not sending the verification code</a></li>
+      <li><a href="/blog/telegram-phone-number-banned/">Telegram says "This phone number is banned"</a></li>
+      <li><a href="/blog/google-phone-number-cannot-be-used-for-verification/">Google: "This phone number cannot be used for verification"</a></li>
+      <li><a href="/blog/textnow-not-receiving-verification-codes/">TextNow not receiving verification codes</a></li>
+      <li><a href="/blog/google-voice-not-receiving-verification-codes/">Google Voice not receiving verification codes</a></li>
     </ul>"""),
-            ("what-to-do", "What to try", """    <ul>
-      <li><strong>Ask for a voice call</strong> if the service offers one.</li>
-      <li><strong>Use email or an authenticator app</strong> where the service allows it instead of SMS.</li>
-      <li><strong>Use a number in the same country</strong> as the service sending the code.</li>
-      <li><strong>Pick a different number</strong> for that service from our <a href="/#ranking">ranking</a> if it keeps failing.</li>
+            ("avoid", "Avoid", "What Not to Do", """    <ul class="avoid-list">
+      <li>Don't tap "Resend" again and again: it is the fastest way to turn a short delay into a day-long block.</li>
+      <li>Don't use a public receive-SMS number for an account you want to keep; anyone can receive its next code.</li>
+      <li>Don't install modified versions of apps or "OTP bypass" tools; they put your account and device at risk and break the platform's rules.</li>
     </ul>"""),
         ],
         "faqs": [
-            ("Can Google Voice receive short codes?", "Often not. Many short-code senders do not deliver to Google Voice, which is a common reason codes from banks never arrive there."),
-            ("Why do I get normal texts but not verification codes?", "Normal texts come from regular numbers. Verification codes often come from short codes, which use different routes that many virtual numbers do not receive."),
-            ("Can a short code reach a number in another country?", "No. Short codes work inside one country only."),
+            ("Why do I get normal texts but not verification codes?", "Normal texts come from regular numbers. Verification codes often come from short codes, which use routes that many virtual numbers do not receive."),
+            ("How long should I wait after too many code requests?", "Usually from one hour to 24 hours. Requesting more codes during the wait can restart it."),
+            ("Will a voice call work when SMS does not?", "Often, if the service still accepts the number. If the number was refused outright because of its type, a call will not help either."),
+            ("Can a short code reach a number in another country?", "No. Short codes only work inside one country."),
         ],
-        "related": ["what-is-a-voip-number", "google-voice-not-receiving-verification-codes", "textnow-not-receiving-verification-codes"],
+        "related": ["what-is-a-voip-number", "voip-vs-non-voip-numbers", "textnow-vs-google-voice"],
+    },
+    {
+        "slug": "voip-vs-non-voip-numbers",
+        "category": "explainers",
+        "date": "2026-12-02",
+        "label": "VoIP vs non-VoIP",
+        "card": "The difference between internet numbers and SIM-based numbers, and why it decides whether your verification code arrives.",
+        "title": "VoIP vs Non-VoIP Numbers: Which One Works for Verification?",
+        "desc": "VoIP numbers run over the internet; non-VoIP numbers come from a mobile carrier. Compare both for OTP verification: acceptance, how apps tell them apart, and which to use when.",
+        "h1": "VoIP vs Non-VoIP Numbers: Which One Works for Verification Codes?",
+        "answer": "A VoIP number runs over the internet, while a non-VoIP number is issued by a mobile carrier and tied to a SIM card. Apps that check a number's line type accept non-VoIP numbers much more often, because they look like an ordinary phone. Almost every free virtual number is VoIP, which is why free numbers fail more often on strict platforms such as WhatsApp.",
+        "sections": [
+            ("compare", "Side by side", "VoIP and Non-VoIP Numbers Compared", """    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr><th scope="col"></th><th scope="col">VoIP number</th><th scope="col">Non-VoIP number</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Issued by</th><td>An internet calling provider or number app</td><td>A mobile carrier</td></tr>
+          <tr><th scope="row">Works through</th><td>An app or website, over the internet</td><td>A SIM card in a phone</td></tr>
+          <tr><th scope="row">Line type in lookups</th><td>"VoIP" or "non-fixed VoIP"</td><td>"Mobile"</td></tr>
+          <tr><th scope="row">Accepted for verification</th><td>Varies: often refused by strict apps</td><td>Accepted by most apps</td></tr>
+          <tr><th scope="row">Free options</th><td>Yes: TextNow, Google Voice, Talkatone, TextFree and others</td><td>Usually comes with a phone plan</td></tr>
+          <tr><th scope="row">Main risk</th><td>Refused by the app, or reclaimed after inactivity</td><td>Blocked if the same number was used for many accounts</td></tr>
+        </tbody>
+      </table>
+    </div>"""),
+            ("non-voip", "Non-VoIP", "What Counts as a Non-VoIP Number", """    <p>A non-VoIP number is a mobile number on a carrier's network: the number on your own SIM card is the most common example. Some online services also provide numbers that come from real SIM cards; carrier lookups report these as mobile, not VoIP.</p>
+    <p>"Non-VoIP" does not mean "always accepted". Platforms also look at how often a number has been used. A SIM-based number shared by many people can be blocked just like a VoIP number.</p>"""),
+            ("detection", "How apps tell", "How Apps Tell the Two Apart", """    <p>Before sending a code, many apps run a <strong>line type lookup</strong>: a database query that returns the number's carrier and whether it is mobile, landline or VoIP. The digits alone don't show it: a US VoIP number and a US mobile number both start with +1 and have ten digits.</p>
+    <p>If the lookup answers "VoIP", a strict app refuses the number, often with a vague error or no message at all. Our <a href="/blog/what-is-a-voip-number/">VoIP explainer</a> covers the lookup in more detail.</p>"""),
+            ("which", "Which to use", "Which Type to Use, and When", """    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr><th scope="col">You need a code for…</th><th scope="col">Best choice</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">A one-off signup on a service that accepts VoIP</th><td>A free VoIP number from our <a href="/#ranking">ranking</a></td></tr>
+          <tr><th scope="row">Google, which often accepts private VoIP numbers</th><td>A private free number with a good Google result</td></tr>
+          <tr><th scope="row">WhatsApp or another strict app</th><td>A number that reports as mobile, ideally your own</td></tr>
+          <tr><th scope="row">An account you will keep for years</th><td>A number you will keep for years, plus an authenticator app</td></tr>
+        </tbody>
+      </table>
+    </div>"""),
+        ],
+        "faqs": [
+            ("Is Google Voice a non-VoIP number?", "No. Google Voice numbers are internet numbers, and lookups report them as VoIP."),
+            ("Are non-VoIP numbers always accepted?", "No. A SIM-based number that has been used for many accounts can still be blocked."),
+            ("Can a VoIP number become non-VoIP?", "Only if it is ported to a mobile carrier, which changes the carrier on record. Its line type then reports as mobile."),
+            ("How can I check if a number is VoIP?", "Use a line type lookup tool, or check what the app that gave you the number says about it."),
+        ],
+        "related": ["what-is-a-voip-number", "why-otp-not-received-on-virtual-number", "whatsapp-not-sending-verification-code"],
+    },
+    {
+        "slug": "textnow-vs-google-voice",
+        "category": "explainers",
+        "date": "2026-12-02",
+        "label": "TextNow vs Google Voice",
+        "card": "The two most popular free US numbers side by side: signup, ads, keeping the number, and which codes each one receives.",
+        "title": "TextNow vs Google Voice: Which Free Number Is Better for Verification?",
+        "desc": "TextNow vs Google Voice for verification codes: compare signup, availability, ads, number expiry and results for Telegram, WhatsApp and Google, plus what App Store users report.",
+        "h1": "TextNow vs Google Voice: Which Free Number Is Better for Verification Codes?",
+        "answer": "Choose Google Voice if you are in the US, already have a US number to link and mainly need Google codes: it has no ads and keeps your number as long as you use it. Choose TextNow if you are in Canada or have no US number, because it signs up with just an email. Neither is reliable for WhatsApp.",
+        "sections": [],   # filled from ranking and review data in build_all()
+        "faqs": [
+            ("Can I use TextNow and Google Voice at the same time?", "Yes. They are separate services, and you can keep one number in each."),
+            ("Does Google Voice work outside the US?", "Free personal Google Voice accounts are set up in the US and need an existing US number to activate. TextNow also covers Canada."),
+            ("Which one keeps my number longer?", "Both reclaim numbers that are not used. Make a call or send a text regularly to keep either one."),
+            ("Do TextNow and Google Voice work for WhatsApp?", "Not reliably. Both give you VoIP numbers, and WhatsApp often refuses them."),
+        ],
+        "related": ["textnow-not-receiving-verification-codes", "google-voice-not-receiving-verification-codes", "voip-vs-non-voip-numbers"],
     },
     {
         "slug": "recycled-phone-numbers-and-your-accounts",
@@ -142,26 +232,8 @@ EXPLAINERS = [
       <li><h3>Update recovery options</h3><p>Change the recovery phone to a number you will keep, and add a recovery email.</p></li>
       <li><h3>Only then let the number go</h3><p>Remove the number from each account before you close the app or cancel the line.</p></li>
     </ol>"""),
-        ],
-        "faqs": [
-            ("How long until a free number is reassigned?", "It depends on the app. Many reclaim numbers after a few weeks or months without activity, so check the app's own rules."),
-            ("Can someone get into my accounts with my old number?", "Yes, if the account still uses that number for login codes or password resets."),
-            ("Is a public receive-SMS number already recycled?", "Effectively yes: it is shared with everyone who visits the site, all the time."),
-        ],
-        "related": ["authenticator-apps-vs-sms-codes", "whatsapp-not-sending-verification-code", "telegram-phone-number-banned"],
-    },
-    {
-        "slug": "authenticator-apps-vs-sms-codes",
-        "category": "safety",
-        "date": "2026-11-24",
-        "label": "2FA",
-        "card": "Why security agencies call SMS the weakest second factor, and when an authenticator app or passkey is the better choice.",
-        "title": "Authenticator Apps vs SMS Codes: Which 2FA Is Safer?",
-        "desc": "SMS codes are the most common second factor but also the weakest. Compare SMS codes, authenticator apps and passkeys, and learn when each one makes sense.",
-        "h1": "Authenticator Apps vs SMS Codes: Which Two-Factor Method Is Safer?",
-        "answer": "SMS codes are better than no second factor, but they can be intercepted through SIM swaps, recycled numbers and lost virtual numbers. Authenticator apps and passkeys are tied to your device instead of a phone number, which makes them safer. Use SMS codes for signup, and switch important accounts to an app or passkey.",
-        "sections": [
-            ("compare", "Side by side", """    <div class="table-wrap">
+            ("authenticator", "Safer second factor", "Authenticator Apps vs SMS Codes", """    <p>An SMS code proves you control a phone number, not that you are you. When a number is recycled, moved to a criminal's SIM in a <strong>SIM swap</strong>, or reclaimed by a free app, the codes go to someone else. The US National Institute of Standards and Technology treats SMS as a restricted authentication method for this reason.</p>
+    <div class="table-wrap">
       <table class="compare-table">
         <thead><tr><th scope="col">Method</th><th scope="col">Tied to</th><th scope="col">Main weakness</th></tr></thead>
         <tbody>
@@ -170,22 +242,16 @@ EXPLAINERS = [
           <tr><th scope="row">Passkey</th><td>Your device and its screen lock</td><td>Not every service supports it yet</td></tr>
         </tbody>
       </table>
-    </div>"""),
-            ("why-sms-weak", "Why SMS is the weakest", """    <p>An SMS code proves you control a phone number, not that you are you. Numbers can be moved to a criminal's SIM in a <strong>SIM swap</strong>, reassigned to a new owner when you stop paying, or reclaimed by a free app. In each case the codes go to someone else. The US National Institute of Standards and Technology has treated SMS as a restricted authentication method for this reason.</p>
-    <p>Virtual numbers add another risk: if the app reclaims the number, or the number is public, you lose the second factor completely.</p>"""),
-            ("when", "When each one fits", """    <ul>
-      <li><strong>SMS codes:</strong> creating an account, low-value services, and services that offer nothing else.</li>
-      <li><strong>Authenticator app:</strong> email, social media, work accounts and anything you can't afford to lose.</li>
-      <li><strong>Passkey:</strong> any service that supports it; it also replaces your password.</li>
-    </ul>
-    <p>A practical approach with a virtual number: use it to sign up, then turn on an authenticator app and remove the phone number from the account's security settings.</p>"""),
+    </div>
+    <p>A practical approach with a virtual number: use it to sign up, then turn on an authenticator app or a passkey and remove the phone number from the account's security settings. Save the backup codes the service gives you, in case you lose the device.</p>"""),
         ],
         "faqs": [
-            ("Is SMS two-factor authentication still worth using?", "Yes, it is much better than a password alone. It is just weaker than an authenticator app or a passkey."),
-            ("What happens if I lose the phone with my authenticator app?", "Use the backup codes you saved when you set it up, or an app that syncs encrypted backups. Save backup codes for every important account."),
-            ("Should I use a virtual number for two-factor authentication?", "Only if it is a private number you will keep. For important accounts an authenticator app is safer."),
+            ("How long until a free number is reassigned?", "It depends on the app. Many reclaim numbers after a few weeks or months without activity, so check the app's own rules."),
+            ("Can someone get into my accounts with my old number?", "Yes, if the account still uses that number for login codes or password resets."),
+            ("Is a public receive-SMS number already recycled?", "Effectively yes: it is shared with everyone who visits the site, all the time."),
+            ("Is an authenticator app safer than SMS codes?", "Yes. It is tied to your device instead of a phone number, so a recycled or swapped number cannot receive your codes."),
         ],
-        "related": ["recycled-phone-numbers-and-your-accounts", "what-is-a-voip-number", "google-phone-number-cannot-be-used-for-verification"],
+        "related": ["why-otp-not-received-on-virtual-number", "whatsapp-not-sending-verification-code", "telegram-phone-number-banned"],
     },
 ]
 
@@ -326,7 +392,7 @@ def article_by_slug(slug):
 
 def read_minutes(a, words=None):
     if words is None:
-        text = " ".join([a.get("answer", "")] + [h for _, h, _ in a.get("sections", [])] + [body for _, _, body in a.get("sections", [])]
+        text = " ".join([a.get("answer", "")] + [" ".join(sec[1:]) for sec in a.get("sections", [])]
                         + [" ".join(c) for c in a.get("causes", [])] + [" ".join(s) for s in a.get("steps", [])]
                         + [" ".join(f) for f in a.get("faqs", [])])
         words = len(re.sub(r"<[^>]+>", " ", text).split())
@@ -360,8 +426,10 @@ def related_cards(slugs):
 
 def build_explainer(a, b):
     path = f"/blog/{a['slug']}/"
-    sections = [b.section(sid, CATEGORIES[a["category"]], h2, body, soft=(i % 2 == 1)) for i, (sid, h2, body) in enumerate(
-        [(sid, title, body) for sid, title, body in a["sections"]])]
+    # a section is (id, h2, body) or (id, eyebrow, h2, body)
+    norm = [sec if len(sec) == 4 else (sec[0], CATEGORIES[a["category"]], sec[1], sec[2]) for sec in a["sections"]]
+    sections = [b.section(sid, eyebrow, h2, body, soft=(i % 2 == 1), narrow=a.get("narrow", True))
+                for i, (sid, eyebrow, h2, body) in enumerate(norm)]
     jsonld = b.ld_base(path, a["label"], headline=a["h1"], extra=[b.ld_faq(a["faqs"])])
     jsonld["@graph"][2]["itemListElement"] = [
         {"@type": "ListItem", "position": 1, "name": "Home", "item": f"{b.DOMAIN}/"},
@@ -473,8 +541,80 @@ def sitemap_paths():
     return ["/blog/"] + [f"/blog/{a['slug']}/" for a in all_articles()]
 
 
+def textnow_vs_gv_sections(b):
+    """Comparison built from data/ranking.json and data/reviews.json, so it stays in sync."""
+    tn, gv = b.BY_ID["textnow"], b.BY_ID["google-voice"]
+    rtn, rgv = APPS.get("textnow"), APPS.get("google-voice")
+
+    def row(label, a, c):
+        return f'          <tr><th scope="row">{label}</th><td>{a}</td><td>{c}</td></tr>'
+
+    def reviews(r):
+        if not r or not r.get("reviews_30d"):
+            return "—"
+        neg = r["verify_negative_share"]
+        return f"{r['verify_mentions_30d']} of {r['reviews_30d']}" + (f" ({neg}% of them 1–2★)" if neg is not None else "")
+
+    rows = "\n".join([
+        row("Countries", "US and Canada", "US only"),
+        row("Sign up with", "An email address", "A Google account plus an existing US phone number"),
+        row("Ads", "Yes, in the free version", "No"),
+        row("Keeping the number", "Reclaimed after a period without calls or texts", "Reclaimed after a few months without activity"),
+        row("Telegram", b.status(tn["telegram"]), b.status(gv["telegram"])),
+        row("WhatsApp", b.status(tn["whatsapp"]), b.status(gv["whatsapp"])),
+        row("Google", b.status(tn["google"]), b.status(gv["google"])),
+        row("Code success in our tests", f"{tn['success']}%", f"{gv['success']}%"),
+        row("Our score", tn["score"], gv["score"]),
+        row("App Store rating", rtn["rating_all_time"] if rtn else "—", rgv["rating_all_time"] if rgv else "—"),
+        row(f"Reviews about codes, last {REVIEWS['window_days']} days", reviews(rtn), reviews(rgv)),
+    ])
+    compare = f"""    <div class="table-wrap">
+      <table class="compare-table">
+        <thead><tr><th scope="col"></th><th scope="col">TextNow</th><th scope="col">Google Voice</th></tr></thead>
+        <tbody>
+{rows}
+        </tbody>
+      </table>
+    </div>
+    <p class="data-note">Platform results and scores come from our <a href="/methodology/">tests</a>; review figures come from our daily <a href="/user-reports/">App Store user reports</a>.</p>"""
+
+    users = ""
+    if rtn and rgv and rtn.get("reviews_30d") and rgv.get("reviews_30d"):
+        more = "TextNow" if rtn["verify_mentions_30d"] >= rgv["verify_mentions_30d"] else "Google Voice"
+        users = f"""    <p>In the last {REVIEWS['window_days']} days, {rtn['verify_mentions_30d']} of {rtn['reviews_30d']} recent TextNow reviews and {rgv['verify_mentions_30d']} of {rgv['reviews_30d']} Google Voice reviews in the App Store mentioned codes, sign-in or verification. {more} had more of these complaints, but it also has far more users ({rtn['ratings_count']:,} ratings for TextNow and {rgv['ratings_count']:,} for Google Voice), so compare the share, not only the count.</p>
+    <p>Recent averages are {rtn['avg_rating_30d']} for TextNow and {rgv['avg_rating_30d']} for Google Voice, both well below their all-time ratings. People with a problem are more likely to write a review. Quotes and the full table are on our <a href="/user-reports/">user reports</a> page.</p>"""
+
+    sections = [
+        ("compare", "Side by side", "TextNow and Google Voice Compared", compare),
+        ("textnow", "TextNow", "Where TextNow Wins", """    <ul>
+      <li><strong>No US number needed.</strong> You sign up with an email address and pick an area code.</li>
+      <li><strong>Canada too.</strong> TextNow gives out Canadian numbers as well as US ones.</li>
+      <li><strong>Works on any device.</strong> Apps for iPhone and Android, plus a web version.</li>
+    </ul>
+    <p>The trade-off: the free version shows ads, and the number is taken back if you stop using it. Codes from some services never arrive; our <a href="/blog/textnow-not-receiving-verification-codes/">TextNow fix</a> covers what to try.</p>"""),
+        ("google-voice", "Google Voice", "Where Google Voice Wins", """    <ul>
+      <li><strong>No ads</strong> and a clean, simple app.</li>
+      <li><strong>Strong for Google codes</strong>, since the number belongs to a Google account.</li>
+      <li><strong>Stable number</strong> as long as you make a call or send a text every few months.</li>
+    </ul>
+    <p>The catch: you need an existing US phone number to set it up, and personal accounts are for the US only. Many short-code senders, including banks, don't deliver to it; see our <a href="/blog/google-voice-not-receiving-verification-codes/">Google Voice fix</a>.</p>"""),
+    ]
+    if users:
+        sections.append(("users", "User reports", "What App Store Users Report", users))
+    sections.append(("verdict", "Verdict", "Which One to Choose", """    <ul>
+      <li><strong>You are in the US and have a US number:</strong> Google Voice.</li>
+      <li><strong>You are in Canada, or have no US number:</strong> TextNow.</li>
+      <li><strong>You need WhatsApp:</strong> neither is reliable; see <a href="/blog/voip-vs-non-voip-numbers/">VoIP vs non-VoIP numbers</a>.</li>
+      <li><strong>You need a code once and will not keep the account:</strong> either works, but check the platform results in our <a href="/#ranking">ranking</a> first.</li>
+    </ul>"""))
+    return sections
+
+
 def build_all(b):
     b.blog_meta = blog_meta
+    for a in EXPLAINERS:
+        if a["slug"] == "textnow-vs-google-voice":
+            a["sections"] = textnow_vs_gv_sections(b)
     fixes.build_all(b)
     for a in EXPLAINERS:
         build_explainer(a, b)

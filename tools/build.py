@@ -47,7 +47,7 @@ TYPE_LABEL = {"private": "Private app", "public": "Public site", "service": "Onl
 e = html.escape
 
 # Pages that no longer exist; their folders are deleted on build.
-RETIRED = ["affiliate-disclosure"] + [v["slug"].strip("/") for v in PLATFORMS.values()] + [v["slug"].strip("/") for v in COUNTRIES.values()]
+RETIRED = ["affiliate-disclosure", "blog/sms-short-codes-explained", "blog/authenticator-apps-vs-sms-codes"] +[v["slug"].strip("/") for v in PLATFORMS.values()] + [v["slug"].strip("/") for v in COUNTRIES.values()]
 
 
 def strip_tags(s):
