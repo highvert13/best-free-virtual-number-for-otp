@@ -474,8 +474,8 @@ def blog_card(a):
 def build_hub(b):
     path = "/blog/"
     items = all_articles()
-    # data story first, then newest; stable order within a date
-    items.sort(key=lambda a: (a["kind"] != "data", a["date"]), reverse=False)
+    # newest first; articles with the same date keep their order in the source
+    items.sort(key=lambda a: a["date"], reverse=True)
     chips = '<button type="button" class="chip is-active" data-filter="all" aria-pressed="true">All</button>' + "".join(
         f'<button type="button" class="chip" data-filter="{k}" aria-pressed="false">{v}</button>' for k, v in CATEGORIES.items())
     jsonld = b.ld_base(path, "Blog", page_type="CollectionPage", extra=[{
@@ -509,9 +509,7 @@ def build_hub(b):
 # Home page blocks
 # --------------------------------------------------------------------------
 def home_blog_block():
-    items = all_articles()
-    picks = [a for a in items if a["kind"] == "data"][:1] + [a for a in items if a["kind"] == "explainer"][:1] + \
-            [a for a in items if a["kind"] == "fix"][:1]
+    picks = sorted(all_articles(), key=lambda a: a["date"], reverse=True)[:3]   # three newest
     cards = "\n".join(blog_card(a) for a in picks)
     return f"""<section class="band" id="blog" aria-labelledby="blog-title">
   <div class="container">
