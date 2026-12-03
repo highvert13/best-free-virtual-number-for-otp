@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "window_days": 30,
   "stores": [
     "US",
@@ -42,29 +42,21 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62022,
-      "reviews_30d": 58,
-      "avg_rating_30d": 2.2,
-      "verify_mentions_30d": 6,
-      "verify_negative_share": 83,
-      "verify_avg_rating_30d": 1.5,
+      "ratings_count": 62019,
+      "reviews_30d": 2,
+      "avg_rating_30d": 3.0,
+      "verify_mentions_30d": 0,
+      "verify_negative_share": null,
+      "verify_avg_rating_30d": null,
       "themes_30d": {
-        "codes": 6,
+        "codes": 0,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 2,
+        "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 4
+        "pricing": 1
       },
-      "quotes": [
-        {
-          "date": "2026-11-23",
-          "rating": 1,
-          "store": "US",
-          "title": "Nov 2026 update disasters",
-          "text": "I have used Voice for close to 15 years. Would on rare occasion have an issue sending out texts to someone I had not texted in a long time. Now with the update I can’t…"
-        }
-      ]
+      "quotes": []
     },
     {
       "id": "talkatone",
