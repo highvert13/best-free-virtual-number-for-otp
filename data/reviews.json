@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "window_days": 30,
   "stores": [
     "US",
@@ -51,7 +51,7 @@
       "rating_all_time": 4.3,
       "ratings_count": 62021,
       "reviews_30d": 1,
-      "avg_rating_30d": 5.0,
+      "avg_rating_30d": 1.0,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
@@ -61,7 +61,7 @@
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 0
       },
       "quotes": []
     },
@@ -99,15 +99,15 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 616958,
-      "reviews_30d": 49,
+      "ratings_count": 617757,
+      "reviews_30d": 50,
       "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 9,
-      "verify_negative_share": 67,
-      "verify_avg_rating_30d": 1.7,
+      "verify_mentions_30d": 8,
+      "verify_negative_share": 62,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 9,
-        "ads": 10,
+        "codes": 8,
+        "ads": 9,
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
