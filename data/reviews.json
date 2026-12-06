@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "window_days": 30,
   "stores": [
     "US",
@@ -150,23 +150,23 @@
       "id": "smsfast",
       "name": "SMSFAST",
       "source_url": "https://smsfast.com/reviews",
-      "reviews_total": 33,
+      "reviews_total": 34,
       "rating_avg": 4.2,
       "negative_count": 6,
       "distribution": {
-        "5": 20,
+        "5": 21,
         "4": 5,
         "3": 4,
         "2": 2,
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 5,
-      "avg_rating_30d": 4.4,
-      "verify_mentions_30d": 4,
-      "verify_negative_share_30d": 25,
-      "verify_mentions": 12,
-      "verify_negative_share": 17,
+      "reviews_30d": 6,
+      "avg_rating_30d": 4.5,
+      "verify_mentions_30d": 5,
+      "verify_negative_share_30d": 20,
+      "verify_mentions": 13,
+      "verify_negative_share": 15,
       "quotes": [
         {
           "date": "2026-11-16",
