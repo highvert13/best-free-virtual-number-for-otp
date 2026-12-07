@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 931881,
-      "reviews_30d": 50,
-      "avg_rating_30d": 3.0,
-      "verify_mentions_30d": 7,
-      "verify_negative_share": 29,
-      "verify_avg_rating_30d": 3.0,
+      "ratings_count": 932442,
+      "reviews_30d": 69,
+      "avg_rating_30d": 2.8,
+      "verify_mentions_30d": 10,
+      "verify_negative_share": 90,
+      "verify_avg_rating_30d": 1.5,
       "themes_30d": {
-        "codes": 7,
-        "ads": 7,
-        "number_lost": 2,
+        "codes": 10,
+        "ads": 6,
+        "number_lost": 1,
         "account_blocked": 1,
-        "call_quality": 1,
-        "pricing": 7
+        "call_quality": 2,
+        "pricing": 8
       },
       "quotes": [
         {
-          "date": "2026-12-01",
+          "date": "2026-12-05",
           "rating": 1,
-          "store": "US",
-          "title": "Scam verification code payment",
-          "text": "I paid two bucks for my verification code to essentially get scammed. Essentially when I paid the two bucks and I resent the code nothing worked. I tried looking at the…"
+          "store": "Canada",
+          "title": "just use another e-sim app like airolo or whatsapp",
+          "text": "Makes it so hard to delete you account. It’s unethical and their UX sucks. Literally just use another e-sim app like airolo on god"
         },
         {
           "date": "2026-11-27",
@@ -49,9 +49,9 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62021,
+      "ratings_count": 62024,
       "reviews_30d": 1,
-      "avg_rating_30d": 1.0,
+      "avg_rating_30d": 5.0,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
@@ -61,7 +61,7 @@
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 0
+        "pricing": 1
       },
       "quotes": []
     },
@@ -70,19 +70,19 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 142922,
-      "reviews_30d": 28,
-      "avg_rating_30d": 2.4,
+      "ratings_count": 142938,
+      "reviews_30d": 34,
+      "avg_rating_30d": 2.6,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
       "verify_avg_rating_30d": 1.8,
       "themes_30d": {
         "codes": 4,
-        "ads": 3,
+        "ads": 2,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 9
+        "pricing": 10
       },
       "quotes": [
         {
@@ -99,29 +99,21 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 617757,
-      "reviews_30d": 50,
-      "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 8,
-      "verify_negative_share": 62,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 618058,
+      "reviews_30d": 6,
+      "avg_rating_30d": 1.2,
+      "verify_mentions_30d": 0,
+      "verify_negative_share": null,
+      "verify_avg_rating_30d": null,
       "themes_30d": {
-        "codes": 8,
-        "ads": 9,
+        "codes": 0,
+        "ads": 0,
         "number_lost": 0,
         "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 9
+        "pricing": 1
       },
-      "quotes": [
-        {
-          "date": "2026-11-24",
-          "rating": 1,
-          "store": "US",
-          "title": "Not free for verification",
-          "text": "You have to pay for text verification messages."
-        }
-      ]
+      "quotes": []
     },
     {
       "id": "nextplus",
