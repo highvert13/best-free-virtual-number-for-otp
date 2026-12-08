@@ -470,15 +470,14 @@ def build_methodology():
         </div>
 
         <h2 id="report">Suggest a service or report an error</h2>
-        <p>Did a number stop working, or should we test a new service? <a href="/contact/">Contact us</a> and choose "Correction" or "Suggest a service".</p>"""
+        <p>Did a number stop working, or should we test a new service? See our <a href="/contact/">contact page</a>.</p>"""
     simple_page("/methodology/", "How We Test", "How We Test Free Virtual Numbers for OTP | " + BRAND,
                 "Our monthly test protocol: how we request OTP codes from Telegram, WhatsApp and Google, how scores are calculated and what changed in the ranking.",
                 "How We Test Free Virtual Numbers",
                 "Every number in our ranking is checked every month on Telegram, WhatsApp and Google. Here is exactly how.",
                 inner, page_type="Article", active="methodology",
                 toc=[("protocol", "Test protocol"), ("score", "How the score works"), ("labels", "Status labels"),
-                     ("what-we-dont-do", "What we do not do"), ("changelog", "Ranking changelog"), ("report", "Report an error")],
-                meta_line=f'Last updated: <time datetime="{DATA["updated"]}">{UPDATED_HUMAN}</time>')
+                     ("what-we-dont-do", "What we do not do"), ("changelog", "Ranking changelog"), ("report", "Report an error")])
 
 
 def build_about():
