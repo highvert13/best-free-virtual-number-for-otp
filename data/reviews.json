@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,34 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 932442,
-      "reviews_30d": 69,
-      "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 10,
-      "verify_negative_share": 90,
-      "verify_avg_rating_30d": 1.5,
+      "ratings_count": 932556,
+      "reviews_30d": 50,
+      "avg_rating_30d": 2.6,
+      "verify_mentions_30d": 5,
+      "verify_negative_share": 100,
+      "verify_avg_rating_30d": 1.0,
       "themes_30d": {
-        "codes": 10,
-        "ads": 6,
+        "codes": 5,
+        "ads": 5,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 2,
-        "pricing": 8
+        "pricing": 6
       },
       "quotes": [
         {
-          "date": "2026-12-05",
+          "date": "2026-12-06",
           "rating": 1,
-          "store": "Canada",
-          "title": "just use another e-sim app like airolo or whatsapp",
-          "text": "Makes it so hard to delete you account. It’s unethical and their UX sucks. Literally just use another e-sim app like airolo on god"
-        },
-        {
-          "date": "2026-11-27",
-          "rating": 5,
           "store": "US",
-          "title": "Straight up lying app",
-          "text": "I downloaded and subscribed so I can have more access to things like receiving a verification code. I am not receiving my codes and the number don’t work in general. I…"
+          "title": "Steel money",
+          "text": "I went on your app so I could get a confirmation code and you blocked the code until I paid you money. I paid and still was unable to get the code. And you don't allow…"
         }
       ]
     },
@@ -49,40 +42,48 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62024,
-      "reviews_30d": 1,
-      "avg_rating_30d": 5.0,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 62018,
+      "reviews_30d": 50,
+      "avg_rating_30d": 2.1,
+      "verify_mentions_30d": 4,
+      "verify_negative_share": 75,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 0,
+        "codes": 4,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 2,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 3
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-11-23",
+          "rating": 1,
+          "store": "US",
+          "title": "Nov 2026 update disasters",
+          "text": "I have used Voice for close to 15 years. Would on rare occasion have an issue sending out texts to someone I had not texted in a long time. Now with the update I can’t…"
+        }
+      ]
     },
     {
       "id": "talkatone",
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 142938,
-      "reviews_30d": 34,
+      "ratings_count": 142958,
+      "reviews_30d": 33,
       "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 4,
-      "verify_negative_share": 75,
-      "verify_avg_rating_30d": 1.8,
+      "verify_mentions_30d": 3,
+      "verify_negative_share": 67,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 4,
-        "ads": 2,
+        "codes": 3,
+        "ads": 1,
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 10
+        "pricing": 9
       },
       "quotes": [
         {
