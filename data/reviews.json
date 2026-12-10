@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 932556,
-      "reviews_30d": 50,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 5,
+      "ratings_count": 932893,
+      "reviews_30d": 71,
+      "avg_rating_30d": 2.9,
+      "verify_mentions_30d": 11,
       "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.0,
+      "verify_avg_rating_30d": 1.1,
       "themes_30d": {
-        "codes": 5,
-        "ads": 5,
+        "codes": 11,
+        "ads": 4,
         "number_lost": 1,
-        "account_blocked": 1,
-        "call_quality": 2,
-        "pricing": 6
+        "account_blocked": 2,
+        "call_quality": 1,
+        "pricing": 9
       },
       "quotes": [
         {
-          "date": "2026-12-06",
+          "date": "2026-12-07",
           "rating": 1,
           "store": "US",
-          "title": "Steel money",
-          "text": "I went on your app so I could get a confirmation code and you blocked the code until I paid you money. I paid and still was unable to get the code. And you don't allow…"
+          "title": "They want to scan your face to use the app",
+          "text": "In order to sign up they require a biometric scan of your face lol no thank you"
         }
       ]
     },
@@ -42,58 +42,42 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62018,
-      "reviews_30d": 50,
-      "avg_rating_30d": 2.1,
-      "verify_mentions_30d": 4,
-      "verify_negative_share": 75,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 62016,
+      "reviews_30d": 1,
+      "avg_rating_30d": 5.0,
+      "verify_mentions_30d": 0,
+      "verify_negative_share": null,
+      "verify_avg_rating_30d": null,
       "themes_30d": {
-        "codes": 4,
+        "codes": 0,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 2,
+        "account_blocked": 0,
         "call_quality": 0,
-        "pricing": 3
+        "pricing": 1
       },
-      "quotes": [
-        {
-          "date": "2026-11-23",
-          "rating": 1,
-          "store": "US",
-          "title": "Nov 2026 update disasters",
-          "text": "I have used Voice for close to 15 years. Would on rare occasion have an issue sending out texts to someone I had not texted in a long time. Now with the update I can’t…"
-        }
-      ]
+      "quotes": []
     },
     {
       "id": "talkatone",
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 142958,
-      "reviews_30d": 33,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 3,
-      "verify_negative_share": 67,
-      "verify_avg_rating_30d": 1.7,
+      "ratings_count": 142973,
+      "reviews_30d": 2,
+      "avg_rating_30d": 1.0,
+      "verify_mentions_30d": 0,
+      "verify_negative_share": null,
+      "verify_avg_rating_30d": null,
       "themes_30d": {
-        "codes": 3,
-        "ads": 1,
+        "codes": 0,
+        "ads": 0,
         "number_lost": 0,
-        "account_blocked": 1,
-        "call_quality": 1,
-        "pricing": 9
+        "account_blocked": 0,
+        "call_quality": 0,
+        "pricing": 0
       },
-      "quotes": [
-        {
-          "date": "2026-11-26",
-          "rating": 1,
-          "store": "US",
-          "title": "terrible",
-          "text": "i hate the app personally because is hard to see and has s terrible interface and acts like you can get a verification message but forces you to pay but doesnt tell you…"
-        }
-      ]
+      "quotes": []
     },
     {
       "id": "textfree",
