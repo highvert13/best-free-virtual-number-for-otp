@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,19 +13,19 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 932893,
-      "reviews_30d": 71,
-      "avg_rating_30d": 2.9,
-      "verify_mentions_30d": 11,
-      "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.1,
+      "ratings_count": 933128,
+      "reviews_30d": 173,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 23,
+      "verify_negative_share": 74,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 11,
-        "ads": 4,
-        "number_lost": 1,
-        "account_blocked": 2,
-        "call_quality": 1,
-        "pricing": 9
+        "codes": 23,
+        "ads": 14,
+        "number_lost": 2,
+        "account_blocked": 4,
+        "call_quality": 4,
+        "pricing": 22
       },
       "quotes": [
         {
@@ -34,6 +34,13 @@
           "store": "US",
           "title": "They want to scan your face to use the app",
           "text": "In order to sign up they require a biometric scan of your face lol no thank you"
+        },
+        {
+          "date": "2026-11-27",
+          "rating": 5,
+          "store": "US",
+          "title": "Straight up lying app",
+          "text": "I downloaded and subscribed so I can have more access to things like receiving a verification code. I am not receiving my codes and the number don’t work in general. I…"
         }
       ]
     },
@@ -42,80 +49,104 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62016,
-      "reviews_30d": 1,
-      "avg_rating_30d": 5.0,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 62017,
+      "reviews_30d": 59,
+      "avg_rating_30d": 2.3,
+      "verify_mentions_30d": 5,
+      "verify_negative_share": 80,
+      "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 0,
+        "codes": 5,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 2,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 4
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-12-09",
+          "rating": 1,
+          "store": "US",
+          "title": "Impossible to verify ID",
+          "text": "Tried 15 times with passport, driver’s license. Keep making noises, move to the right, to the left, down, doesn’t take a picture. Took a pic once and then said it wasn’t…"
+        }
+      ]
     },
     {
       "id": "talkatone",
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 142973,
-      "reviews_30d": 2,
-      "avg_rating_30d": 1.0,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 142983,
+      "reviews_30d": 34,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 3,
+      "verify_negative_share": 67,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 0,
-        "ads": 0,
+        "codes": 3,
+        "ads": 1,
         "number_lost": 0,
-        "account_blocked": 0,
-        "call_quality": 0,
-        "pricing": 0
+        "account_blocked": 1,
+        "call_quality": 1,
+        "pricing": 9
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-11-26",
+          "rating": 1,
+          "store": "US",
+          "title": "terrible",
+          "text": "i hate the app personally because is hard to see and has s terrible interface and acts like you can get a verification message but forces you to pay but doesnt tell you…"
+        }
+      ]
     },
     {
       "id": "textfree",
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 618058,
-      "reviews_30d": 6,
-      "avg_rating_30d": 1.2,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 618661,
+      "reviews_30d": 48,
+      "avg_rating_30d": 2.8,
+      "verify_mentions_30d": 7,
+      "verify_negative_share": 71,
+      "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 0,
-        "ads": 0,
+        "codes": 7,
+        "ads": 9,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 5
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-11-24",
+          "rating": 1,
+          "store": "US",
+          "title": "Not free for verification",
+          "text": "You have to pay for text verification messages."
+        }
+      ]
     },
     {
       "id": "nextplus",
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89373,
-      "reviews_30d": 6,
-      "avg_rating_30d": 2.3,
+      "ratings_count": 89336,
+      "reviews_30d": 7,
+      "avg_rating_30d": 2.7,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
       "themes_30d": {
         "codes": 0,
-        "ads": 1,
+        "ads": 2,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 1,
         "call_quality": 0,
         "pricing": 0
       },
@@ -127,19 +158,19 @@
       "id": "smsfast",
       "name": "SMSFAST",
       "source_url": "https://smsfast.com/reviews",
-      "reviews_total": 34,
+      "reviews_total": 35,
       "rating_avg": 4.2,
       "negative_count": 6,
       "distribution": {
-        "5": 21,
+        "5": 22,
         "4": 5,
         "3": 4,
         "2": 2,
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 6,
-      "avg_rating_30d": 4.5,
+      "reviews_30d": 7,
+      "avg_rating_30d": 4.6,
       "verify_mentions_30d": 5,
       "verify_negative_share_30d": 20,
       "verify_mentions": 13,
