@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "window_days": 30,
   "stores": [
     "US",
@@ -14,26 +14,33 @@
       "app_id": 314716233,
       "rating_all_time": 4.8,
       "ratings_count": 933606,
-      "reviews_30d": 23,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 5,
-      "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.2,
+      "reviews_30d": 174,
+      "avg_rating_30d": 2.8,
+      "verify_mentions_30d": 27,
+      "verify_negative_share": 74,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 5,
-        "ads": 1,
-        "number_lost": 0,
-        "account_blocked": 1,
-        "call_quality": 0,
-        "pricing": 5
+        "codes": 27,
+        "ads": 13,
+        "number_lost": 2,
+        "account_blocked": 6,
+        "call_quality": 4,
+        "pricing": 21
       },
       "quotes": [
         {
-          "date": "2026-12-05",
+          "date": "2026-12-12",
           "rating": 1,
-          "store": "Canada",
-          "title": "just use another e-sim app like airolo or whatsapp",
-          "text": "Makes it so hard to delete you account. It’s unethical and their UX sucks. Literally just use another e-sim app like airolo on god"
+          "store": "US",
+          "title": "I’m sorry face verication??",
+          "text": "It’s very sketchy and weird that it makes you verify your face. That is incredibly sketchy and creepy."
+        },
+        {
+          "date": "2026-12-10",
+          "rating": 5,
+          "store": "US",
+          "title": "Awesome if you have Wi-Fi",
+          "text": "Allows me to stay in touch with friends keep in contact with my parents as well as doctors and dr appointment also really nice when I need a referral code sent…"
         }
       ]
     },
@@ -42,21 +49,29 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62020,
-      "reviews_30d": 1,
-      "avg_rating_30d": 5.0,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 62021,
+      "reviews_30d": 52,
+      "avg_rating_30d": 2.1,
+      "verify_mentions_30d": 5,
+      "verify_negative_share": 80,
+      "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 0,
+        "codes": 5,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 0,
+        "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 3
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-12-09",
+          "rating": 1,
+          "store": "US",
+          "title": "Impossible to verify ID",
+          "text": "Tried 15 times with passport, driver’s license. Keep making noises, move to the right, to the left, down, doesn’t take a picture. Took a pic once and then said it wasn’t…"
+        }
+      ]
     },
     {
       "id": "talkatone",
@@ -65,7 +80,7 @@
       "rating_all_time": 4.7,
       "ratings_count": 143009,
       "reviews_30d": 34,
-      "avg_rating_30d": 2.8,
+      "avg_rating_30d": 2.9,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
       "verify_avg_rating_30d": 1.8,
@@ -75,7 +90,7 @@
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 9
+        "pricing": 8
       },
       "quotes": [
         {
@@ -92,28 +107,36 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 619033,
-      "reviews_30d": 4,
-      "avg_rating_30d": 1.2,
-      "verify_mentions_30d": 0,
-      "verify_negative_share": null,
-      "verify_avg_rating_30d": null,
+      "ratings_count": 619363,
+      "reviews_30d": 54,
+      "avg_rating_30d": 2.6,
+      "verify_mentions_30d": 9,
+      "verify_negative_share": 78,
+      "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 0,
-        "ads": 0,
-        "number_lost": 0,
-        "account_blocked": 0,
-        "call_quality": 0,
-        "pricing": 0
+        "codes": 9,
+        "ads": 10,
+        "number_lost": 1,
+        "account_blocked": 1,
+        "call_quality": 1,
+        "pricing": 5
       },
-      "quotes": []
+      "quotes": [
+        {
+          "date": "2026-12-12",
+          "rating": 2,
+          "store": "US",
+          "title": "Is broken >:(",
+          "text": "Every time I try to make an account with my email, Google, or Apple account, it keeps giving me the same error over and over again, and so I tried to sign in with them…"
+        }
+      ]
     },
     {
       "id": "nextplus",
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89336,
+      "ratings_count": 89300,
       "reviews_30d": 7,
       "avg_rating_30d": 2.7,
       "verify_mentions_30d": 0,
