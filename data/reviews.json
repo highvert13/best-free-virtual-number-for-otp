@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "window_days": 30,
   "stores": [
     "US",
@@ -78,19 +78,19 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143009,
-      "reviews_30d": 34,
-      "avg_rating_30d": 2.9,
-      "verify_mentions_30d": 4,
-      "verify_negative_share": 75,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 143021,
+      "reviews_30d": 32,
+      "avg_rating_30d": 3.1,
+      "verify_mentions_30d": 3,
+      "verify_negative_share": 67,
+      "verify_avg_rating_30d": 2.0,
       "themes_30d": {
-        "codes": 4,
-        "ads": 1,
+        "codes": 3,
+        "ads": 2,
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 8
+        "pricing": 7
       },
       "quotes": [
         {
@@ -169,10 +169,10 @@
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 8,
-      "avg_rating_30d": 4.5,
-      "verify_mentions_30d": 5,
-      "verify_negative_share_30d": 20,
+      "reviews_30d": 6,
+      "avg_rating_30d": 4.7,
+      "verify_mentions_30d": 3,
+      "verify_negative_share_30d": 0,
       "verify_mentions": 13,
       "verify_negative_share": 15,
       "quotes": [
