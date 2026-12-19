@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 933606,
+      "ratings_count": 934450,
       "reviews_30d": 174,
-      "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 27,
-      "verify_negative_share": 74,
-      "verify_avg_rating_30d": 1.8,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 23,
+      "verify_negative_share": 78,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 27,
+        "codes": 23,
         "ads": 13,
-        "number_lost": 2,
-        "account_blocked": 6,
-        "call_quality": 4,
-        "pricing": 21
+        "number_lost": 1,
+        "account_blocked": 8,
+        "call_quality": 3,
+        "pricing": 19
       },
       "quotes": [
         {
-          "date": "2026-12-12",
-          "rating": 1,
+          "date": "2026-12-15",
+          "rating": 2,
           "store": "US",
-          "title": "I’m sorry face verication??",
-          "text": "It’s very sketchy and weird that it makes you verify your face. That is incredibly sketchy and creepy."
+          "title": "Son",
+          "text": "Needing to pay for an verification is so stupid 🫩"
         },
         {
           "date": "2026-12-10",
@@ -49,9 +49,9 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62021,
-      "reviews_30d": 52,
-      "avg_rating_30d": 2.1,
+      "ratings_count": 62029,
+      "reviews_30d": 47,
+      "avg_rating_30d": 2.2,
       "verify_mentions_30d": 5,
       "verify_negative_share": 80,
       "verify_avg_rating_30d": 1.6,
@@ -78,15 +78,15 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143021,
-      "reviews_30d": 32,
-      "avg_rating_30d": 3.1,
-      "verify_mentions_30d": 3,
-      "verify_negative_share": 67,
-      "verify_avg_rating_30d": 2.0,
+      "ratings_count": 143043,
+      "reviews_30d": 34,
+      "avg_rating_30d": 2.9,
+      "verify_mentions_30d": 4,
+      "verify_negative_share": 75,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 3,
-        "ads": 2,
+        "codes": 4,
+        "ads": 1,
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 1,
@@ -94,11 +94,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-11",
-          "rating": 2,
+          "date": "2026-12-17",
+          "rating": 1,
           "store": "US",
-          "title": "What happened I can’t log in into my account",
-          "text": "Please review it and let me log in into my account"
+          "title": "Capybara robloxmc",
+          "text": "This is dumb because Talkatone the owners want me to pay for Talkatone premium just for codes to get sent to me so I’m gonna switch to Ryle now and I’m gonna tell my…"
         }
       ]
     },
@@ -107,27 +107,27 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 619363,
-      "reviews_30d": 54,
+      "ratings_count": 620063,
+      "reviews_30d": 51,
       "avg_rating_30d": 2.6,
       "verify_mentions_30d": 9,
-      "verify_negative_share": 78,
-      "verify_avg_rating_30d": 1.6,
+      "verify_negative_share": 89,
+      "verify_avg_rating_30d": 1.3,
       "themes_30d": {
         "codes": 9,
         "ads": 10,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 5
+        "pricing": 4
       },
       "quotes": [
         {
-          "date": "2026-12-12",
-          "rating": 2,
+          "date": "2026-12-14",
+          "rating": 1,
           "store": "US",
-          "title": "Is broken >:(",
-          "text": "Every time I try to make an account with my email, Google, or Apple account, it keeps giving me the same error over and over again, and so I tried to sign in with them…"
+          "title": "Error code 7163",
+          "text": "I tried to make a new account but keep getting this error code when setting a password"
         }
       ]
     },
@@ -137,16 +137,16 @@
       "app_id": 920869470,
       "rating_all_time": 4.6,
       "ratings_count": 89300,
-      "reviews_30d": 7,
-      "avg_rating_30d": 2.7,
+      "reviews_30d": 8,
+      "avg_rating_30d": 2.5,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
       "themes_30d": {
         "codes": 0,
         "ads": 2,
-        "number_lost": 0,
-        "account_blocked": 1,
+        "number_lost": 1,
+        "account_blocked": 2,
         "call_quality": 0,
         "pricing": 0
       },
@@ -169,8 +169,8 @@
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 6,
-      "avg_rating_30d": 4.7,
+      "reviews_30d": 5,
+      "avg_rating_30d": 4.6,
       "verify_mentions_30d": 3,
       "verify_negative_share_30d": 0,
       "verify_mentions": 13,
