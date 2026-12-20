@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 934450,
-      "reviews_30d": 174,
+      "ratings_count": 934597,
+      "reviews_30d": 171,
       "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 23,
-      "verify_negative_share": 78,
+      "verify_mentions_30d": 24,
+      "verify_negative_share": 79,
       "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 23,
-        "ads": 13,
+        "codes": 24,
+        "ads": 14,
         "number_lost": 1,
-        "account_blocked": 8,
+        "account_blocked": 7,
         "call_quality": 3,
         "pricing": 19
       },
       "quotes": [
         {
-          "date": "2026-12-15",
+          "date": "2026-12-18",
           "rating": 2,
           "store": "US",
-          "title": "Son",
-          "text": "Needing to pay for an verification is so stupid 🫩"
+          "title": "Not that good",
+          "text": "Not that good to be honest need to pay to lock your number and can’t get codes from apps"
         },
         {
           "date": "2026-12-10",
@@ -49,8 +49,8 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62029,
-      "reviews_30d": 47,
+      "ratings_count": 62027,
+      "reviews_30d": 46,
       "avg_rating_30d": 2.2,
       "verify_mentions_30d": 5,
       "verify_negative_share": 80,
@@ -59,7 +59,7 @@
         "codes": 5,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 1,
+        "account_blocked": 2,
         "call_quality": 0,
         "pricing": 3
       },
@@ -78,9 +78,9 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143043,
+      "ratings_count": 143053,
       "reviews_30d": 34,
-      "avg_rating_30d": 2.9,
+      "avg_rating_30d": 2.7,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
       "verify_avg_rating_30d": 1.8,
@@ -88,9 +88,9 @@
         "codes": 4,
         "ads": 1,
         "number_lost": 0,
-        "account_blocked": 1,
+        "account_blocked": 2,
         "call_quality": 1,
-        "pricing": 7
+        "pricing": 8
       },
       "quotes": [
         {
@@ -107,14 +107,14 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 620063,
-      "reviews_30d": 51,
+      "ratings_count": 620228,
+      "reviews_30d": 52,
       "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 9,
-      "verify_negative_share": 89,
+      "verify_mentions_30d": 10,
+      "verify_negative_share": 90,
       "verify_avg_rating_30d": 1.3,
       "themes_30d": {
-        "codes": 9,
+        "codes": 10,
         "ads": 10,
         "number_lost": 1,
         "account_blocked": 1,
@@ -123,11 +123,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-18",
           "rating": 1,
           "store": "US",
-          "title": "Error code 7163",
-          "text": "I tried to make a new account but keep getting this error code when setting a password"
+          "title": "Horrible App, not recommended at all",
+          "text": "Beyond horrible app. Do NOT make the mistake I made of using this app for receiving confirmation codes. It is the worst app in the whole world."
         }
       ]
     },
@@ -136,15 +136,15 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89300,
-      "reviews_30d": 8,
-      "avg_rating_30d": 2.5,
+      "ratings_count": 89302,
+      "reviews_30d": 6,
+      "avg_rating_30d": 3.0,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
       "themes_30d": {
         "codes": 0,
-        "ads": 2,
+        "ads": 1,
         "number_lost": 1,
         "account_blocked": 2,
         "call_quality": 0,
@@ -158,23 +158,23 @@
       "id": "smsfast",
       "name": "SMSFAST",
       "source_url": "https://smsfast.com/reviews",
-      "reviews_total": 36,
+      "reviews_total": 37,
       "rating_avg": 4.2,
       "negative_count": 6,
       "distribution": {
-        "5": 22,
+        "5": 23,
         "4": 6,
         "3": 4,
         "2": 2,
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 5,
-      "avg_rating_30d": 4.6,
-      "verify_mentions_30d": 3,
+      "reviews_30d": 6,
+      "avg_rating_30d": 4.7,
+      "verify_mentions_30d": 4,
       "verify_negative_share_30d": 0,
-      "verify_mentions": 13,
-      "verify_negative_share": 15,
+      "verify_mentions": 14,
+      "verify_negative_share": 14,
       "quotes": [
         {
           "date": "2026-11-16",
@@ -183,10 +183,10 @@
           "text": "codes dont come half the time and its annoying af. support told me to use a vpn but it makes my internet slow as hell so idk. maybe its just me but sometimes the codes…"
         },
         {
-          "date": "2026-11-16",
+          "date": "2026-12-19",
           "rating": 5,
-          "title": "Honestly not a bad service for sms verif",
-          "text": "I purchased a number for the service, since for some reason the code isnt arriving in my country, and I successfully received the sms. Of course it wasnt on the first…"
+          "title": "pretty decent so far",
+          "text": "been using it for week, mostly for google, codes coming pretty well. prices are alright compared to other sites. overall pretty happy with it"
         }
       ]
     }
