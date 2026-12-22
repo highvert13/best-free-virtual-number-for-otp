@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "window_days": 30,
   "stores": [
     "US",
@@ -14,18 +14,18 @@
       "app_id": 314716233,
       "rating_all_time": 4.8,
       "ratings_count": 934762,
-      "reviews_30d": 173,
-      "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 24,
-      "verify_negative_share": 83,
-      "verify_avg_rating_30d": 1.6,
+      "reviews_30d": 50,
+      "avg_rating_30d": 2.8,
+      "verify_mentions_30d": 8,
+      "verify_negative_share": 100,
+      "verify_avg_rating_30d": 1.2,
       "themes_30d": {
-        "codes": 24,
-        "ads": 14,
-        "number_lost": 2,
-        "account_blocked": 7,
-        "call_quality": 3,
-        "pricing": 20
+        "codes": 8,
+        "ads": 3,
+        "number_lost": 0,
+        "account_blocked": 4,
+        "call_quality": 1,
+        "pricing": 4
       },
       "quotes": [
         {
@@ -34,13 +34,6 @@
           "store": "US",
           "title": "Face recognization not working",
           "text": "I take a picture of my head I look left and I look right it thinks I am a robot and if it doesn’t think I’m a robot it still says couldn’t do verification I do not know…"
-        },
-        {
-          "date": "2026-12-10",
-          "rating": 5,
-          "store": "US",
-          "title": "Awesome if you have Wi-Fi",
-          "text": "Allows me to stay in touch with friends keep in contact with my parents as well as doctors and dr appointment also really nice when I need a referral code sent…"
         }
       ]
     },
@@ -169,9 +162,9 @@
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 6,
-      "avg_rating_30d": 4.7,
-      "verify_mentions_30d": 4,
+      "reviews_30d": 5,
+      "avg_rating_30d": 4.6,
+      "verify_mentions_30d": 3,
       "verify_negative_share_30d": 0,
       "verify_mentions": 14,
       "verify_negative_share": 14,
