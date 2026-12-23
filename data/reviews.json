@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,34 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 934762,
-      "reviews_30d": 50,
-      "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 8,
-      "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.2,
+      "ratings_count": 934938,
+      "reviews_30d": 72,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 13,
+      "verify_negative_share": 85,
+      "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 8,
-        "ads": 3,
-        "number_lost": 0,
-        "account_blocked": 4,
+        "codes": 13,
+        "ads": 5,
+        "number_lost": 1,
+        "account_blocked": 5,
         "call_quality": 1,
-        "pricing": 4
+        "pricing": 9
       },
       "quotes": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-21",
           "rating": 1,
           "store": "US",
-          "title": "Face recognization not working",
-          "text": "I take a picture of my head I look left and I look right it thinks I am a robot and if it doesn’t think I’m a robot it still says couldn’t do verification I do not know…"
+          "title": "No",
+          "text": "Spent $ to unlock my number so i could receive verification codes. The codes were never shown and i can’t seem to do anything about it. Weird things going on"
+        },
+        {
+          "date": "2026-12-21",
+          "rating": 5,
+          "store": "US",
+          "title": "Awesome",
+          "text": "I can say that this help much being limited to just WiFi and no service I love that if you look into the app you can receive points for verification codes always works…"
         }
       ]
     },
@@ -42,8 +49,8 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62028,
-      "reviews_30d": 44,
+      "ratings_count": 62030,
+      "reviews_30d": 41,
       "avg_rating_30d": 2.2,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
@@ -58,11 +65,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-09",
+          "date": "2026-12-21",
           "rating": 1,
           "store": "US",
-          "title": "Impossible to verify ID",
-          "text": "Tried 15 times with passport, driver’s license. Keep making noises, move to the right, to the left, down, doesn’t take a picture. Took a pic once and then said it wasn’t…"
+          "title": "Not working",
+          "text": "Have tried several times to make a call. I’ve already verified my identity and I have uninstalled and reinstalled. I tried choosing a phone number then attempted to make…"
         }
       ]
     },
@@ -71,7 +78,7 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143057,
+      "ratings_count": 143080,
       "reviews_30d": 35,
       "avg_rating_30d": 2.7,
       "verify_mentions_30d": 4,
@@ -100,19 +107,19 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 620390,
-      "reviews_30d": 53,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 11,
-      "verify_negative_share": 91,
-      "verify_avg_rating_30d": 1.4,
+      "ratings_count": 620719,
+      "reviews_30d": 52,
+      "avg_rating_30d": 2.7,
+      "verify_mentions_30d": 10,
+      "verify_negative_share": 80,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 11,
-        "ads": 10,
+        "codes": 10,
+        "ads": 9,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 5
+        "pricing": 4
       },
       "quotes": [
         {
@@ -121,6 +128,13 @@
           "store": "US",
           "title": "Misleading",
           "text": "I honestly thought it would’ve been free but I open the app for a verification code and next thing you know it’s asking me to pay for a subscription."
+        },
+        {
+          "date": "2026-12-20",
+          "rating": 4,
+          "store": "US",
+          "title": "My review",
+          "text": "Yall should allow people to open up their verification codes without having premium"
         }
       ]
     },
@@ -129,7 +143,7 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89313,
+      "ratings_count": 89307,
       "reviews_30d": 7,
       "avg_rating_30d": 3.0,
       "verify_mentions_30d": 0,
