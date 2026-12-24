@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,19 +13,19 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 934938,
-      "reviews_30d": 72,
-      "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 13,
-      "verify_negative_share": 85,
+      "ratings_count": 935178,
+      "reviews_30d": 173,
+      "avg_rating_30d": 2.8,
+      "verify_mentions_30d": 25,
+      "verify_negative_share": 84,
       "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 13,
-        "ads": 5,
-        "number_lost": 1,
-        "account_blocked": 5,
-        "call_quality": 1,
-        "pricing": 9
+        "codes": 25,
+        "ads": 14,
+        "number_lost": 2,
+        "account_blocked": 10,
+        "call_quality": 2,
+        "pricing": 19
       },
       "quotes": [
         {
@@ -50,18 +50,18 @@
       "app_id": 318698524,
       "rating_all_time": 4.3,
       "ratings_count": 62030,
-      "reviews_30d": 41,
-      "avg_rating_30d": 2.2,
+      "reviews_30d": 40,
+      "avg_rating_30d": 2.4,
       "verify_mentions_30d": 4,
-      "verify_negative_share": 75,
-      "verify_avg_rating_30d": 1.5,
+      "verify_negative_share": 50,
+      "verify_avg_rating_30d": 2.2,
       "themes_30d": {
         "codes": 4,
         "ads": 0,
         "number_lost": 0,
-        "account_blocked": 2,
+        "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 3
+        "pricing": 2
       },
       "quotes": [
         {
@@ -70,6 +70,13 @@
           "store": "US",
           "title": "Not working",
           "text": "Have tried several times to make a call. I’ve already verified my identity and I have uninstalled and reinstalled. I tried choosing a phone number then attempted to make…"
+        },
+        {
+          "date": "2026-12-22",
+          "rating": 4,
+          "store": "US",
+          "title": "Media Matters",
+          "text": "There should be gallery option to see shared pictures and videos like the normal messaging app or WhatsApp."
         }
       ]
     },
@@ -78,9 +85,9 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143080,
-      "reviews_30d": 35,
-      "avg_rating_30d": 2.7,
+      "ratings_count": 143094,
+      "reviews_30d": 36,
+      "avg_rating_30d": 2.5,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
       "verify_avg_rating_30d": 1.8,
@@ -88,7 +95,7 @@
         "codes": 4,
         "ads": 2,
         "number_lost": 0,
-        "account_blocked": 2,
+        "account_blocked": 3,
         "call_quality": 1,
         "pricing": 9
       },
@@ -107,14 +114,14 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 620719,
-      "reviews_30d": 52,
-      "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 10,
-      "verify_negative_share": 80,
-      "verify_avg_rating_30d": 1.7,
+      "ratings_count": 620812,
+      "reviews_30d": 48,
+      "avg_rating_30d": 2.6,
+      "verify_mentions_30d": 9,
+      "verify_negative_share": 78,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 10,
+        "codes": 9,
         "ads": 9,
         "number_lost": 1,
         "account_blocked": 1,
@@ -144,8 +151,8 @@
       "app_id": 920869470,
       "rating_all_time": 4.6,
       "ratings_count": 89307,
-      "reviews_30d": 7,
-      "avg_rating_30d": 3.0,
+      "reviews_30d": 8,
+      "avg_rating_30d": 3.2,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
