@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,15 +13,15 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 935509,
-      "reviews_30d": 174,
+      "ratings_count": 935666,
+      "reviews_30d": 175,
       "avg_rating_30d": 2.8,
-      "verify_mentions_30d": 23,
+      "verify_mentions_30d": 24,
       "verify_negative_share": 83,
       "verify_avg_rating_30d": 1.6,
       "themes_30d": {
-        "codes": 23,
-        "ads": 17,
+        "codes": 24,
+        "ads": 16,
         "number_lost": 1,
         "account_blocked": 10,
         "call_quality": 1,
@@ -29,11 +29,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-23",
+          "date": "2026-12-25",
           "rating": 1,
           "store": "US",
-          "title": "Stop stealing data",
-          "text": "Don’t use the bad app, it ask your Apple ID and Google account, then ask face verification without alternative. I lost two accounts infos, will delete asap."
+          "title": "broke verification",
+          "text": "it keeps looping back to the press and hold verification.needs fixed"
         },
         {
           "date": "2026-12-21",
@@ -49,7 +49,7 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62028,
+      "ratings_count": 62037,
       "reviews_30d": 35,
       "avg_rating_30d": 2.4,
       "verify_mentions_30d": 4,
@@ -85,19 +85,19 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143099,
-      "reviews_30d": 33,
+      "ratings_count": 143106,
+      "reviews_30d": 31,
       "avg_rating_30d": 2.5,
-      "verify_mentions_30d": 3,
+      "verify_mentions_30d": 2,
       "verify_negative_share": 100,
-      "verify_avg_rating_30d": 1.3,
+      "verify_avg_rating_30d": 1.5,
       "themes_30d": {
-        "codes": 3,
+        "codes": 2,
         "ads": 2,
         "number_lost": 0,
         "account_blocked": 3,
         "call_quality": 1,
-        "pricing": 8
+        "pricing": 7
       },
       "quotes": [
         {
@@ -114,15 +114,15 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 621236,
-      "reviews_30d": 49,
+      "ratings_count": 621335,
+      "reviews_30d": 48,
       "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 8,
-      "verify_negative_share": 75,
+      "verify_mentions_30d": 9,
+      "verify_negative_share": 78,
       "verify_avg_rating_30d": 1.9,
       "themes_30d": {
-        "codes": 8,
-        "ads": 9,
+        "codes": 9,
+        "ads": 8,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
@@ -130,11 +130,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-19",
+          "date": "2026-12-25",
           "rating": 2,
           "store": "US",
-          "title": "Misleading",
-          "text": "I honestly thought it would’ve been free but I open the app for a verification code and next thing you know it’s asking me to pay for a subscription."
+          "title": "Unable to login",
+          "text": "Hello I can’t login to my account it keep circling when I try . I was having technical issues with photos amd was asked to logout and back in to see if that resolved the…"
         },
         {
           "date": "2026-12-20",
@@ -150,7 +150,7 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89305,
+      "ratings_count": 89300,
       "reviews_30d": 5,
       "avg_rating_30d": 3.4,
       "verify_mentions_30d": 0,
