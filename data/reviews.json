@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,19 +13,19 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 935666,
-      "reviews_30d": 175,
+      "ratings_count": 935783,
+      "reviews_30d": 176,
       "avg_rating_30d": 2.8,
       "verify_mentions_30d": 24,
-      "verify_negative_share": 83,
-      "verify_avg_rating_30d": 1.6,
+      "verify_negative_share": 79,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
         "codes": 24,
         "ads": 16,
         "number_lost": 1,
         "account_blocked": 10,
-        "call_quality": 1,
-        "pricing": 19
+        "call_quality": 0,
+        "pricing": 20
       },
       "quotes": [
         {
@@ -36,11 +36,11 @@
           "text": "it keeps looping back to the press and hold verification.needs fixed"
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-26",
           "rating": 5,
           "store": "US",
-          "title": "Awesome",
-          "text": "I can say that this help much being limited to just WiFi and no service I love that if you look into the app you can receive points for verification codes always works…"
+          "title": "Very Good app",
+          "text": "Had this app installed for almost a week now needed another number for an account verification on an account that had already used my phone number once before ,,so it…"
         }
       ]
     },
@@ -49,19 +49,19 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62037,
-      "reviews_30d": 35,
-      "avg_rating_30d": 2.4,
-      "verify_mentions_30d": 4,
-      "verify_negative_share": 50,
-      "verify_avg_rating_30d": 2.2,
+      "ratings_count": 62044,
+      "reviews_30d": 30,
+      "avg_rating_30d": 2.3,
+      "verify_mentions_30d": 3,
+      "verify_negative_share": 67,
+      "verify_avg_rating_30d": 2.0,
       "themes_30d": {
-        "codes": 4,
+        "codes": 3,
         "ads": 0,
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 2
+        "pricing": 0
       },
       "quotes": [
         {
@@ -85,7 +85,7 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143106,
+      "ratings_count": 143125,
       "reviews_30d": 31,
       "avg_rating_30d": 2.5,
       "verify_mentions_30d": 2,
@@ -114,15 +114,15 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 621335,
-      "reviews_30d": 48,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 9,
-      "verify_negative_share": 78,
-      "verify_avg_rating_30d": 1.9,
+      "ratings_count": 621596,
+      "reviews_30d": 47,
+      "avg_rating_30d": 2.5,
+      "verify_mentions_30d": 8,
+      "verify_negative_share": 88,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 9,
-        "ads": 8,
+        "codes": 8,
+        "ads": 7,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
@@ -150,7 +150,7 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89300,
+      "ratings_count": 89301,
       "reviews_30d": 5,
       "avg_rating_30d": 3.4,
       "verify_mentions_30d": 0,
