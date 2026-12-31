@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,34 +13,34 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 936058,
-      "reviews_30d": 176,
+      "ratings_count": 936266,
+      "reviews_30d": 177,
       "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 25,
-      "verify_negative_share": 80,
-      "verify_avg_rating_30d": 1.7,
+      "verify_mentions_30d": 27,
+      "verify_negative_share": 78,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 25,
+        "codes": 27,
         "ads": 17,
         "number_lost": 1,
         "account_blocked": 11,
         "call_quality": 2,
-        "pricing": 18
+        "pricing": 19
       },
       "quotes": [
         {
-          "date": "2026-12-27",
+          "date": "2026-12-29",
           "rating": 1,
           "store": "US",
-          "title": "It sucks.",
-          "text": "It kept asking me over and over again to “press and hold to blah blah blah” and when I did another one would show up to the point I couldn’t even log in. one star."
+          "title": "verifying",
+          "text": "it’s my first time downloading it and i did the press and hold so many times bcs it kept popping up until i got tired and delete it"
         },
         {
-          "date": "2026-12-26",
+          "date": "2026-12-29",
           "rating": 5,
-          "store": "US",
-          "title": "Very Good app",
-          "text": "Had this app installed for almost a week now needed another number for an account verification on an account that had already used my phone number once before ,,so it…"
+          "store": "Canada",
+          "title": "Number verification Free of Cost",
+          "text": "The only thing i do not enjoy from this app is number verification costs additional payment. That can be purchased by paying one time fee or free all together!"
         }
       ]
     },
@@ -52,11 +52,11 @@
       "ratings_count": 62050,
       "reviews_30d": 29,
       "avg_rating_30d": 2.4,
-      "verify_mentions_30d": 3,
-      "verify_negative_share": 67,
-      "verify_avg_rating_30d": 2.0,
+      "verify_mentions_30d": 4,
+      "verify_negative_share": 75,
+      "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 3,
+        "codes": 4,
         "ads": 0,
         "number_lost": 0,
         "account_blocked": 1,
@@ -65,11 +65,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-21",
+          "date": "2026-12-29",
           "rating": 1,
           "store": "US",
-          "title": "Not working",
-          "text": "Have tried several times to make a call. I’ve already verified my identity and I have uninstalled and reinstalled. I tried choosing a phone number then attempted to make…"
+          "title": "Set Up",
+          "text": "The ID verification system is difficult to use, and took way too long"
         },
         {
           "date": "2026-12-22",
@@ -85,9 +85,9 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143138,
+      "ratings_count": 143145,
       "reviews_30d": 32,
-      "avg_rating_30d": 2.6,
+      "avg_rating_30d": 2.5,
       "verify_mentions_30d": 2,
       "verify_negative_share": 100,
       "verify_avg_rating_30d": 1.5,
@@ -114,9 +114,9 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 621913,
-      "reviews_30d": 45,
-      "avg_rating_30d": 2.5,
+      "ratings_count": 622110,
+      "reviews_30d": 44,
+      "avg_rating_30d": 2.6,
       "verify_mentions_30d": 8,
       "verify_negative_share": 88,
       "verify_avg_rating_30d": 1.8,
@@ -150,9 +150,9 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89303,
+      "ratings_count": 89316,
       "reviews_30d": 8,
-      "avg_rating_30d": 3.0,
+      "avg_rating_30d": 3.2,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
       "verify_avg_rating_30d": null,
@@ -160,7 +160,7 @@
         "codes": 0,
         "ads": 0,
         "number_lost": 1,
-        "account_blocked": 2,
+        "account_blocked": 1,
         "call_quality": 0,
         "pricing": 1
       },
@@ -172,23 +172,23 @@
       "id": "smsfast",
       "name": "SMSFAST",
       "source_url": "https://smsfast.com/reviews",
-      "reviews_total": 39,
+      "reviews_total": 40,
       "rating_avg": 4.3,
       "negative_count": 6,
       "distribution": {
-        "5": 24,
+        "5": 25,
         "4": 7,
         "3": 4,
         "2": 2,
         "1": 2
       },
       "first_review": "2026-06-23",
-      "reviews_30d": 6,
+      "reviews_30d": 7,
       "avg_rating_30d": 4.7,
-      "verify_mentions_30d": 2,
+      "verify_mentions_30d": 3,
       "verify_negative_share_30d": 0,
-      "verify_mentions": 14,
-      "verify_negative_share": 14,
+      "verify_mentions": 15,
+      "verify_negative_share": 13,
       "quotes": [
         {
           "date": "2026-11-16",
