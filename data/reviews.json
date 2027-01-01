@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,14 +13,14 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 936266,
-      "reviews_30d": 177,
+      "ratings_count": 936405,
+      "reviews_30d": 176,
       "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 27,
-      "verify_negative_share": 78,
+      "verify_mentions_30d": 28,
+      "verify_negative_share": 79,
       "verify_avg_rating_30d": 1.8,
       "themes_30d": {
-        "codes": 27,
+        "codes": 28,
         "ads": 17,
         "number_lost": 1,
         "account_blocked": 11,
@@ -29,11 +29,11 @@
       },
       "quotes": [
         {
-          "date": "2026-12-29",
+          "date": "2026-12-30",
           "rating": 1,
           "store": "US",
-          "title": "verifying",
-          "text": "it’s my first time downloading it and i did the press and hold so many times bcs it kept popping up until i got tired and delete it"
+          "title": "WARNING DO NOT PURCHASE",
+          "text": "1) It requires a face scan to sign up, 2) Immediately after texting anyone through the app they started to receive a ton of spam calls, meaning TextNow sells all your…"
         },
         {
           "date": "2026-12-29",
@@ -49,8 +49,8 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62050,
-      "reviews_30d": 29,
+      "ratings_count": 62046,
+      "reviews_30d": 28,
       "avg_rating_30d": 2.4,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
@@ -85,9 +85,9 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143145,
-      "reviews_30d": 32,
-      "avg_rating_30d": 2.5,
+      "ratings_count": 143157,
+      "reviews_30d": 31,
+      "avg_rating_30d": 2.4,
       "verify_mentions_30d": 2,
       "verify_negative_share": 100,
       "verify_avg_rating_30d": 1.5,
@@ -96,7 +96,7 @@
         "ads": 2,
         "number_lost": 0,
         "account_blocked": 3,
-        "call_quality": 1,
+        "call_quality": 0,
         "pricing": 7
       },
       "quotes": [
@@ -114,27 +114,27 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 622110,
-      "reviews_30d": 44,
-      "avg_rating_30d": 2.6,
-      "verify_mentions_30d": 8,
-      "verify_negative_share": 88,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 622275,
+      "reviews_30d": 43,
+      "avg_rating_30d": 2.5,
+      "verify_mentions_30d": 9,
+      "verify_negative_share": 89,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 8,
+        "codes": 9,
         "ads": 7,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 4
+        "pricing": 5
       },
       "quotes": [
         {
-          "date": "2026-12-25",
-          "rating": 2,
-          "store": "US",
-          "title": "Unable to login",
-          "text": "Hello I can’t login to my account it keep circling when I try . I was having technical issues with photos amd was asked to logout and back in to see if that resolved the…"
+          "date": "2026-12-30",
+          "rating": 1,
+          "store": "Canada",
+          "title": "Yeah app",
+          "text": "5$ a week, is ridiculous, always bombarded by adds, so much so it’s not worth the use, can’t receive verification codes to this number without paying. Not worth the…"
         },
         {
           "date": "2026-12-20",
@@ -150,8 +150,8 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89316,
-      "reviews_30d": 8,
+      "ratings_count": 89314,
+      "reviews_30d": 9,
       "avg_rating_30d": 3.2,
       "verify_mentions_30d": 0,
       "verify_negative_share": null,
@@ -162,7 +162,7 @@
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 1
+        "pricing": 2
       },
       "quotes": []
     }
