@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "window_days": 30,
   "stores": [
     "US",
@@ -13,27 +13,27 @@
       "name": "TextNow",
       "app_id": 314716233,
       "rating_all_time": 4.8,
-      "ratings_count": 936405,
-      "reviews_30d": 176,
-      "avg_rating_30d": 2.7,
-      "verify_mentions_30d": 28,
-      "verify_negative_share": 79,
-      "verify_avg_rating_30d": 1.8,
+      "ratings_count": 936442,
+      "reviews_30d": 175,
+      "avg_rating_30d": 2.6,
+      "verify_mentions_30d": 30,
+      "verify_negative_share": 80,
+      "verify_avg_rating_30d": 1.7,
       "themes_30d": {
-        "codes": 28,
+        "codes": 30,
         "ads": 17,
         "number_lost": 1,
-        "account_blocked": 11,
-        "call_quality": 2,
-        "pricing": 19
+        "account_blocked": 10,
+        "call_quality": 3,
+        "pricing": 20
       },
       "quotes": [
         {
-          "date": "2026-12-30",
+          "date": "2026-12-31",
           "rating": 1,
           "store": "US",
-          "title": "WARNING DO NOT PURCHASE",
-          "text": "1) It requires a face scan to sign up, 2) Immediately after texting anyone through the app they started to receive a ton of spam calls, meaning TextNow sells all your…"
+          "title": "dont bother",
+          "text": "it will not let me make an account or a number and when i want to sign up it takes me to a bright white screen and i cant do anything or press anything its just white"
         },
         {
           "date": "2026-12-29",
@@ -49,8 +49,8 @@
       "name": "Google Voice",
       "app_id": 318698524,
       "rating_all_time": 4.3,
-      "ratings_count": 62046,
-      "reviews_30d": 28,
+      "ratings_count": 62043,
+      "reviews_30d": 29,
       "avg_rating_30d": 2.4,
       "verify_mentions_30d": 4,
       "verify_negative_share": 75,
@@ -61,7 +61,7 @@
         "number_lost": 0,
         "account_blocked": 1,
         "call_quality": 0,
-        "pricing": 0
+        "pricing": 1
       },
       "quotes": [
         {
@@ -85,9 +85,9 @@
       "name": "Talkatone",
       "app_id": 397648381,
       "rating_all_time": 4.7,
-      "ratings_count": 143157,
-      "reviews_30d": 31,
-      "avg_rating_30d": 2.4,
+      "ratings_count": 143168,
+      "reviews_30d": 30,
+      "avg_rating_30d": 2.3,
       "verify_mentions_30d": 2,
       "verify_negative_share": 100,
       "verify_avg_rating_30d": 1.5,
@@ -96,8 +96,8 @@
         "ads": 2,
         "number_lost": 0,
         "account_blocked": 3,
-        "call_quality": 0,
-        "pricing": 7
+        "call_quality": 1,
+        "pricing": 8
       },
       "quotes": [
         {
@@ -114,19 +114,19 @@
       "name": "TextFree",
       "app_id": 399355755,
       "rating_all_time": 4.7,
-      "ratings_count": 622275,
-      "reviews_30d": 43,
+      "ratings_count": 622484,
+      "reviews_30d": 47,
       "avg_rating_30d": 2.5,
       "verify_mentions_30d": 9,
       "verify_negative_share": 89,
       "verify_avg_rating_30d": 1.7,
       "themes_30d": {
         "codes": 9,
-        "ads": 7,
+        "ads": 8,
         "number_lost": 1,
         "account_blocked": 1,
         "call_quality": 1,
-        "pricing": 5
+        "pricing": 7
       },
       "quotes": [
         {
@@ -150,7 +150,7 @@
       "name": "Nextplus",
       "app_id": 920869470,
       "rating_all_time": 4.6,
-      "ratings_count": 89314,
+      "ratings_count": 89310,
       "reviews_30d": 9,
       "avg_rating_30d": 3.2,
       "verify_mentions_30d": 0,
